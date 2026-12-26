@@ -6,9 +6,6 @@
   3. Lower bound arithmetic: list every degree profile that satisfies the
      inequalities of the proof. None exists with 38 or fewer edges.
 
-The script does not prove the inequalities themselves. Those are Lemmas 2 to 4
-and Section 3 of paper/b25.pdf.
-
 Needs Python 3.6 or later and nothing else. Exits with status 1 on any failure.
 """
 import string
